@@ -10,7 +10,7 @@ I enjoy turning complex business requirements into clean, maintainable products,
 - I'm currently working as a Fullstack Engineer
 - I previously worked at CardinalStone, building fintech and investment products
 - I'm interested in fintech, data products, developer experience, and scalable web platforms
-- You can reach me at: your-email@example.com
+- You can reach me at: bmubarak88@gmail.com
 
 ### Skills
 
@@ -18,7 +18,7 @@ I enjoy turning complex business requirements into clean, maintainable products,
   <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,tailwind,vite,react,nextjs,nodejs,express,nestjs,redux,postgres,mysql,mongodb,docker,git,github" />
 </p>
 
-### What I Work On
+### Things I've Worked On
 
 - Fullstack web applications with React, Next.js, Node.js, and TypeScript
 - Fintech and investment platforms
