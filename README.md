@@ -35,7 +35,7 @@ I enjoy turning complex business requirements into clean, maintainable products,
 ### Socials
 
 <p align="left">
-  <a href="https://github.com/bolade" target="_blank">
+  <a href="https://github.com/boladek" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/mubarak-adekunle" target="_blank">
@@ -46,5 +46,5 @@ I enjoy turning complex business requirements into clean, maintainable products,
 ### GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bolade&layout=compact&theme=default" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=boladek&layout=compact&theme=default" alt="Top Languages" />
 </p>
