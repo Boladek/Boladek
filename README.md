@@ -1,4 +1,3 @@
-```md
 # Hi, I'm Mubarak Adekunle
 
 ## Fullstack Engineer
@@ -49,4 +48,3 @@ I enjoy turning complex business requirements into clean, maintainable products,
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bolade&layout=compact&theme=default" alt="Top Languages" />
 </p>
-```
