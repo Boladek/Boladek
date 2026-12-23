@@ -29,7 +29,7 @@ Fintech/investment data products, including list screeners, dashboards, AI resea
 **CS Alpha — Securities trading & portfolio management**
 Live platform at <a href="https://app.cardinalstone.com" target="_blank" rel="noopener noreferrer">app.cardinalstone.com</a> — built at CardinalStone.
 
-<strong><a href="https://github.com/Boladek/smartdeals-event-app" target="_blank" rel="noopener noreferrer">Eventlify</a></strong> — Event platform with payments
+<strong><a href="https://smartdeals.com.ng/event/" target="_blank" rel="noopener noreferrer">Eventlify</a></strong> — Event platform with payments
 React + Vite event platform with ticket purchase via wallet and bank-transfer virtual accounts.
 
 <strong><a href="https://github.com/Boladek/scraper-cacher" target="_blank" rel="noopener noreferrer">Scraper-Cacher</a></strong> — Link metadata service
