@@ -23,30 +23,30 @@ I turn complex business requirements into clean, maintainable products — with 
 
 ## Featured work
 
-**[Stears](https://www.stears.co) — Full-Stack Engineer** · Investment research and data platform
+<strong><a href="https://www.stears.co" target="_blank" rel="noopener noreferrer">Stears</a> — Full-Stack Engineer</strong> · Investment research and data platform
 Fintech/investment data products, including list screeners, dashboards, AI research tools and shared component systems.
 
 **CS Alpha — Securities trading & portfolio management**
-Live platform at [app.cardinalstone.com](https://app.cardinalstone.com) — built at CardinalStone.
+Live platform at <a href="https://app.cardinalstone.com" target="_blank" rel="noopener noreferrer">app.cardinalstone.com</a> — built at CardinalStone.
 
-**[Eventlify](https://github.com/Boladek/smartdeals-event-app)** — Event platform with payments
+<strong><a href="https://github.com/Boladek/smartdeals-event-app" target="_blank" rel="noopener noreferrer">Eventlify</a></strong> — Event platform with payments
 React + Vite event platform with ticket purchase via wallet and bank-transfer virtual accounts.
 
-**[Scraper-Cacher](https://github.com/Boladek/scraper-cacher)** — Link metadata service
+<strong><a href="https://github.com/Boladek/scraper-cacher" target="_blank" rel="noopener noreferrer">Scraper-Cacher</a></strong> — Link metadata service
 NestJS + GraphQL service that extracts page metadata and caches URLs in Redis.
 
 **Smart Deals Licensing** — Vehicle licensing portal
 Vehicle licence application, renewal and administration portal built with React, TypeScript and Vite.
 
-**[Countdown](https://countdown.biz)** — Public accountability platform
+<strong><a href="https://countdown.biz" target="_blank" rel="noopener noreferrer">Countdown</a></strong> — Public accountability platform
 Tracks public promises and their fulfilment.
 
 ## Let's connect
 
 <p align="left">
-  <a href="https://github.com/Boladek"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/mubarak-adekunle"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:bmubarak88@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Boladek" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/mubarak-adekunle" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:bmubarak88@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
