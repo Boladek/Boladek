@@ -23,7 +23,7 @@ I turn complex business requirements into clean, maintainable products — with 
 
 ## Featured work
 
-**Stears — Full-Stack Engineer** · Investment research and data platform
+**[Stears](https://www.stears.co) — Full-Stack Engineer** · Investment research and data platform
 Fintech/investment data products, including list screeners, dashboards, AI research tools and shared component systems.
 
 **CS Alpha — Securities trading & portfolio management**
@@ -35,8 +35,8 @@ React + Vite event platform with ticket purchase via wallet and bank-transfer vi
 **[Scraper-Cacher](https://github.com/Boladek/scraper-cacher)** — Link metadata service
 NestJS + GraphQL service that extracts page metadata and caches URLs in Redis.
 
-**[Shipments API](https://github.com/Boladek/shipments)** — REST API with Swagger docs
-CRUD shipment service with documented endpoints.
+**Smart Deals Licensing** — Vehicle licensing portal
+Vehicle licence application, renewal and administration portal built with React, TypeScript and Vite.
 
 **[Countdown](https://countdown.biz)** — Public accountability platform
 Tracks public promises and their fulfilment.
