@@ -12,6 +12,8 @@ I turn complex business requirements into clean, maintainable products — with 
 - Fintech and investment platforms — trading, portfolio management and financial data
 - End-to-end product delivery: React/Next.js frontend, Node/NestJS APIs, SQL & NoSQL data
 - Authentication, KYC, payments and workflow-heavy systems
+- AI-powered features — research agents, prompt-driven screeners and LLM-backed workflows
+- Data presentation — interactive dashboards, screeners, charts and research experiences
 - Internal tools, operational dashboards and data products
 - Quality that ships: tests, clear error states, responsive interfaces and accessibility
 
@@ -24,7 +26,7 @@ I turn complex business requirements into clean, maintainable products — with 
 ## Featured work
 
 <strong><a href="https://www.stears.co" target="_blank" rel="noopener noreferrer">Stears</a> — Full-Stack Engineer</strong> · Investment research and data platform
-Fintech/investment data products, including list screeners, dashboards, AI research tools and shared component systems.
+Fintech/investment data products, including AI-powered research tools, prompt-driven screeners, interactive data presentations, dashboards and shared component systems.
 
 <strong><a href="https://app.cardinalstone.com" target="_blank" rel="noopener noreferrer">CS Alpha</a> — Securities trading &amp; portfolio management</strong>
 Built at CardinalStone.
