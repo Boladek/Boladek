@@ -26,8 +26,8 @@ I turn complex business requirements into clean, maintainable products — with 
 <strong><a href="https://www.stears.co" target="_blank" rel="noopener noreferrer">Stears</a> — Full-Stack Engineer</strong> · Investment research and data platform
 Fintech/investment data products, including list screeners, dashboards, AI research tools and shared component systems.
 
-**CS Alpha — Securities trading & portfolio management**
-Live platform at <a href="https://app.cardinalstone.com" target="_blank" rel="noopener noreferrer">app.cardinalstone.com</a> — built at CardinalStone.
+<strong><a href="https://app.cardinalstone.com" target="_blank" rel="noopener noreferrer">CS Alpha</a> — Securities trading &amp; portfolio management</strong>
+Built at CardinalStone.
 
 <strong><a href="https://smartdeals.com.ng/event/" target="_blank" rel="noopener noreferrer">Eventlify</a></strong> — Event platform with payments
 React + Vite event platform with ticket purchase via wallet and bank-transfer virtual accounts.
