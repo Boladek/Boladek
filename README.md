@@ -1,50 +1,54 @@
-# Hi, I'm Mubarak Adekunle
+# Hi, I'm Mubarak Adekunle 👋
 
-## Fullstack Engineer
+**Full-Stack Engineer · React, Next.js, TypeScript & Node.js**
+📍 Lagos, Nigeria · Open to full-time & contract roles
 
-I'm a fullstack software engineer with 5+ years of experience building secure, scalable, and user-focused web applications across fintech, investment platforms, data products, internal tools, and public-interest technology.
+I'm a full-stack engineer with **5+ years** of experience building secure, scalable, user-focused web products across fintech, investment platforms, data products and public-interest technology.
 
-I enjoy turning complex business requirements into clean, maintainable products, with a strong focus on frontend experience, API integrations, reliability, and practical engineering delivery.
+I turn complex business requirements into clean, maintainable products — with a strong focus on frontend experience, API integrations, reliability and practical delivery.
 
-- I'm based in Lagos, Nigeria
-- I'm currently working as a Fullstack Engineer
-- I previously worked at CardinalStone, building fintech and investment products
-- I'm interested in fintech, data products, developer experience, and scalable web platforms
-- You can reach me at: bmubarak88@gmail.com
+## What I work on
 
-### Skills
+- Fintech and investment platforms — trading, portfolio management and financial data
+- End-to-end product delivery: React/Next.js frontend, Node/NestJS APIs, SQL & NoSQL data
+- Authentication, KYC, payments and workflow-heavy systems
+- Internal tools, operational dashboards and data products
+- Quality that ships: tests, clear error states, responsive interfaces and accessibility
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,tailwind,vite,react,nextjs,nodejs,express,nestjs,redux,postgres,mysql,mongodb,docker,git,github" />
-</p>
-
-### Things I've Worked On
-
-- Fullstack web applications with React, Next.js, Node.js, and TypeScript
-- Fintech and investment platforms
-- API integrations and backend services
-- Internal tools and operational dashboards
-- Authentication, KYC, payments, and workflow-heavy systems
-- Clean, responsive interfaces with strong attention to user experience
-
-### Featured Work
-
-- **[CS Alpha](https://app.cardinalstone.com)** - Securities trading and portfolio management platform
-- **[Countdown](https://countdown.biz)** - Public accountability platform for tracking public promises and fulfilment
-
-### Socials
+## Tech stack
 
 <p align="left">
-  <a href="https://github.com/boladek" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/mubarak-adekunle" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,nestjs,express,postgres,mysql,mongodb,redux,tailwind,docker,git,github,python,vite" alt="React, Next.js, TypeScript, JavaScript, Node.js, NestJS, Express, PostgreSQL, MySQL, MongoDB, Redux, Tailwind CSS, Docker, Git, GitHub, Python, Vite" />
 </p>
 
-### GitHub Stats
+## Featured work
+
+**Stears — Full-Stack Engineer** · Investment research and data platform
+Fintech/investment data products, including list screeners, dashboards, AI research tools and shared component systems.
+
+**CS Alpha — Securities trading & portfolio management**
+Live platform at [app.cardinalstone.com](https://app.cardinalstone.com) — built at CardinalStone.
+
+**[Eventlify](https://github.com/Boladek/smartdeals-event-app)** — Event platform with payments
+React + Vite event platform with ticket purchase via wallet and bank-transfer virtual accounts.
+
+**[Scraper-Cacher](https://github.com/Boladek/scraper-cacher)** — Link metadata service
+NestJS + GraphQL service that extracts page metadata and caches URLs in Redis.
+
+**[Shipments API](https://github.com/Boladek/shipments)** — REST API with Swagger docs
+CRUD shipment service with documented endpoints.
+
+**[Countdown](https://countdown.biz)** — Public accountability platform
+Tracks public promises and their fulfilment.
+
+## Let's connect
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=boladek&layout=compact&theme=default" alt="Top Languages" />
+  <a href="https://github.com/Boladek"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/mubarak-adekunle"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:bmubarak88@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+---
+
+<sub>Most of my production work lives in private and organisation repositories, so my public contribution graph only shows part of the picture.</sub>
